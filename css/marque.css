@@ -1,0 +1,369 @@
+
+/* =========================================
+   B-CLIP — BRAND MANAGEMENT PAGE
+   ========================================= */
+
+.brand-page-heading {
+    margin-bottom: 35px;
+}
+
+.brand-page-heading h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 42px);
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.brand-page-heading p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* MAIN GRID */
+
+.brand-layout-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
+    align-items: start;
+    gap: 22px;
+}
+
+/* EDITOR */
+
+.brand-editor-card {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    background: linear-gradient(145deg, #15151f, #101018);
+}
+
+.brand-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 25px;
+    margin-bottom: 27px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand-heading-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: rgba(139,92,246,0.15);
+    color: #c4b5fd;
+    font-size: 23px;
+}
+
+.brand-card-heading h2 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.brand-card-heading p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* FORM */
+
+.brand-form-group {
+    margin-bottom: 26px;
+}
+
+.brand-form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.required-star {
+    color: #c084fc;
+}
+
+.brand-form-group .form-control {
+    min-height: 51px;
+    padding: 14px 16px;
+    border-radius: 11px;
+    background: #0c0c14;
+    font-size: 13px;
+}
+
+.brand-form-group textarea.form-control {
+    min-height: 125px;
+    line-height: 1.7;
+}
+
+.brand-form-group .form-control:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139,92,246,0.1);
+}
+
+.brand-field-hint {
+    display: block;
+    margin-top: 9px;
+    color: #777789;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* FORM ACTIONS */
+
+.brand-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+}
+
+.brand-form-actions .btn {
+    min-height: 48px;
+}
+
+.brand-form-actions .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* FEEDBACK */
+
+.brand-feedback {
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    border-radius: 11px;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.brand-feedback-error {
+    border: 1px solid rgba(248,113,113,0.2);
+    background: rgba(248,113,113,0.08);
+    color: #fca5a5;
+}
+
+.brand-feedback-success {
+    border: 1px solid rgba(74,222,128,0.2);
+    background: rgba(74,222,128,0.08);
+    color: #86efac;
+}
+
+/* SIDE COLUMN */
+
+.brand-side-column {
+    display: grid;
+    gap: 17px;
+}
+
+/* BRAND PREVIEW */
+
+.brand-identity-card {
+    position: relative;
+    overflow: hidden;
+    padding: 26px;
+    border: 1px solid rgba(167,139,250,0.22);
+    border-radius: 19px;
+    background:
+        radial-gradient(circle at 85% 5%, rgba(168,85,247,0.23), transparent 45%),
+        linear-gradient(145deg, #21163a, #11111b);
+}
+
+.brand-preview-label {
+    color: #c4b5fd;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.brand-preview-symbol {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    margin: 27px 0 20px;
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 19px;
+    background: rgba(255,255,255,0.07);
+    color: white;
+    font-size: 31px;
+}
+
+.brand-identity-card h3 {
+    overflow-wrap: anywhere;
+    font-family: var(--font-heading);
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.brand-identity-card > p {
+    color: #aaa1bd;
+    font-size: 12px;
+}
+
+.brand-preview-divider {
+    height: 1px;
+    margin: 23px 0 17px;
+    background: rgba(255,255,255,0.12);
+}
+
+.brand-preview-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4c9e8;
+    font-size: 10px;
+}
+
+.brand-preview-status span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #a78bfa;
+}
+
+/* INFORMATION CARD */
+
+.brand-info-card {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    background: #13131d;
+}
+
+.brand-info-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 16px;
+    border-radius: 11px;
+    background: rgba(139,92,246,0.13);
+    color: #c4b5fd;
+    font-size: 19px;
+}
+
+.brand-info-card > h3 {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.brand-info-card > p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.brand-benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 0;
+    border-top: 1px solid var(--border);
+}
+
+.brand-benefit-item > span {
+    color: #a78bfa;
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.brand-benefit-item strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 11px;
+}
+
+.brand-benefit-item p {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* TIP CARD */
+
+.brand-tip-card {
+    padding: 20px;
+    border: 1px solid rgba(139,92,246,0.17);
+    border-radius: 15px;
+    background: rgba(139,92,246,0.06);
+}
+
+.brand-tip-card > span {
+    display: block;
+    margin-bottom: 10px;
+    color: #c4b5fd;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.brand-tip-card p {
+    color: #b7b4c4;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .brand-layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-side-column {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .brand-tip-card {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .brand-page-heading h1 {
+        font-size: 31px;
+    }
+
+    .brand-page-heading p {
+        font-size: 12px;
+    }
+
+    .brand-editor-card {
+        padding: 21px 17px;
+    }
+
+    .brand-card-heading h2 {
+        font-size: 16px;
+    }
+
+    .brand-form-actions {
+        display: block;
+    }
+
+    .brand-form-actions .btn {
+        width: 100%;
+    }
+
+    .brand-side-column {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-tip-card {
+        grid-column: auto;
+    }
+
+}
