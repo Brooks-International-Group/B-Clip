@@ -1,0 +1,591 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tableau de bord | B-Clip</title>
+
+    <meta name="description"
+        content="Gérez vos projets vidéo, vos générations et votre espace créatif B-Clip.">
+
+    <meta name="theme-color" content="#08080d">
+<link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout" id="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="dashboard-sidebar" id="dashboard-sidebar">
+
+            <a href="index.html" class="logo dashboard-logo" id="dashboard-logo">
+                <span class="logo-icon">B</span>
+                B-Clip
+            </a>
+
+            <div class="sidebar-section">
+
+                <span class="sidebar-label">ESPACE DE TRAVAIL</span>
+
+                <nav class="sidebar-nav" id="dashboard-navigation">
+
+                    <a href="dashboard.html"
+                        class="sidebar-link active"
+                        id="sidebar-dashboard">
+
+                        <span class="sidebar-icon">▦</span>
+                        Tableau de bord
+
+                    </a>
+
+                    <a href="nouveau.html"
+                        class="sidebar-link"
+                        id="sidebar-new-project">
+
+                        <span class="sidebar-icon">＋</span>
+                        Nouvelle création
+
+                    </a>
+
+                    <a href="#projects-section"
+                        class="sidebar-link"
+                        id="sidebar-projects">
+
+                        <span class="sidebar-icon">▤</span>
+                        Mes projets
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <div class="sidebar-section">
+
+                <span class="sidebar-label">MON ENTREPRISE</span>
+
+                <nav class="sidebar-nav">
+
+                    <a href="marque.html"
+                        class="sidebar-link"
+                        id="sidebar-brand">
+
+                        <span class="sidebar-icon">◇</span>
+                        Ma marque
+
+                    </a>
+
+                    <a href="tarifs.html"
+                        class="sidebar-link"
+                        id="sidebar-subscription">
+
+                        <span class="sidebar-icon">✧</span>
+                        Abonnement
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help" id="sidebar-help">
+
+                    <div class="help-icon">✦</div>
+
+                    <h4>Besoin d'aide ?</h4>
+
+                    <p>
+                        Découvrez comment tirer le meilleur
+                        de votre espace B-Clip.
+                    </p>
+
+                    <a href="guide.html" id="sidebar-guide-link">
+                        Consulter le guide →
+                    </a>
+
+                </div>
+
+
+                <div class="sidebar-profile" id="sidebar-profile">
+
+                    <div class="profile-avatar" id="profile-avatar">
+                        B
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong id="sidebar-user-name">
+                            Mon compte
+                        </strong>
+
+                        <span>Compte B-Clip</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="dashboard-main" id="dashboard-main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="dashboard-topbar" id="dashboard-topbar">
+
+                <div class="topbar-left">
+
+                    <span class="topbar-breadcrumb">
+                        Espace de travail
+                    </span>
+
+                    <span class="breadcrumb-separator">/</span>
+
+                    <strong>Tableau de bord</strong>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <a href="nouveau.html"
+                        class="btn btn-primary topbar-create-button"
+                        id="topbar-create-button">
+
+                        <span>＋</span>
+                        Nouvelle vidéo
+
+                    </a>
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary logout-button"
+                        id="logout-button">
+
+                        Déconnexion
+
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <div class="dashboard-content">
+
+
+                <!-- WELCOME -->
+
+                <section class="dashboard-welcome"
+                    id="dashboard-welcome">
+
+                    <div>
+
+                        <span class="dashboard-eyebrow">
+                            VOTRE ESPACE CRÉATIF
+                        </span>
+
+                        <h1>
+                            Bonjour,
+                            <span class="gradient-text"
+                                id="dash-name">
+                                Créateur
+                            </span>
+                            <span class="welcome-wave">✦</span>
+                        </h1>
+
+                        <p>
+                            Retrouvez vos projets et préparez
+                            votre prochain contenu.
+                        </p>
+
+                    </div>
+
+
+                    <a href="nouveau.html"
+                        class="btn btn-primary welcome-button"
+                        id="welcome-create-button">
+
+                        <span>＋</span>
+                        Créer un contenu
+
+                    </a>
+
+                </section>
+
+
+                <!-- QUICK STATS -->
+
+                <section class="dashboard-stats"
+                    id="dashboard-stats">
+
+                    <article class="dashboard-stat-card"
+                        id="stat-projects">
+
+                        <div class="stat-card-top">
+
+                            <span class="stat-card-label">
+                                Mes projets
+                            </span>
+
+                            <span class="stat-card-icon purple">
+                                ▤
+                            </span>
+
+                        </div>
+
+                        <strong class="stat-card-value">
+                            <span id="projects-count">—</span>
+                        </strong>
+
+                        <span class="stat-card-description">
+                            Projets enregistrés
+                        </span>
+
+                    </article>
+
+
+                    <article class="dashboard-stat-card"
+                        id="stat-generations">
+
+                        <div class="stat-card-top">
+
+                            <span class="stat-card-label">
+                                Générations
+                            </span>
+
+                            <span class="stat-card-icon blue">
+                                ✧
+                            </span>
+
+                        </div>
+
+                        <strong class="stat-card-value">
+                            <span id="generations-count">—</span>
+                        </strong>
+
+                        <span class="stat-card-description">
+                            Historique de création
+                        </span>
+
+                    </article>
+
+
+                    <article class="dashboard-stat-card"
+                        id="stat-plan">
+
+                        <div class="stat-card-top">
+
+                            <span class="stat-card-label">
+                                Mon abonnement
+                            </span>
+
+                            <span class="stat-card-icon violet">
+                                ◈
+                            </span>
+
+                        </div>
+
+                        <strong class="stat-card-plan">
+                            B-Clip
+                        </strong>
+
+                        <span class="stat-card-description">
+                            Votre espace professionnel
+                        </span>
+
+                    </article>
+
+                </section>
+
+
+                <!-- QUOTA -->
+
+                <section class="quota-card" id="quota-card">
+
+                    <div class="quota-card-content">
+
+                        <div class="quota-icon">
+                            ✦
+                        </div>
+
+                        <div class="quota-information">
+
+                            <span class="quota-label">
+                                VOTRE ABONNEMENT
+                            </span>
+
+                            <h2>
+                                Votre espace de création
+                            </h2>
+
+                            <p id="dash-quota">
+                                Chargement de votre abonnement...
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <a href="tarifs.html"
+                        class="btn btn-secondary quota-button"
+                        id="quota-upgrade-button">
+
+                        Découvrir les offres →
+
+                    </a>
+
+                </section>
+
+
+                <!-- PROJECTS -->
+
+                <section class="projects-section"
+                    id="projects-section">
+
+
+                    <div class="projects-header">
+
+                        <div>
+
+                            <span class="dashboard-eyebrow">
+                                VOTRE ACTIVITÉ
+                            </span>
+
+                            <h2>Vos projets récents</h2>
+
+                            <p>
+                                Retrouvez vos idées et vos contenus
+                                préparés avec B-Clip.
+                            </p>
+
+                        </div>
+
+
+                        <a href="nouveau.html"
+                            class="btn btn-secondary"
+                            id="projects-create-button">
+
+                            ＋ Nouveau projet
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- ERROR -->
+
+                    <div class="dashboard-alert error-alert"
+                        id="projects-error"
+                        role="alert"
+                        aria-live="polite"
+                        hidden>
+
+                        <span>!</span>
+
+                        <p>
+                            Impossible de charger vos projets.
+                        </p>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div class="projects-empty"
+                        id="projects-empty"
+                        hidden>
+
+                        <div class="empty-icon">
+                            ✧
+                        </div>
+
+                        <h3>
+                            Votre espace est prêt.
+                        </h3>
+
+                        <p>
+                            Vous n'avez pas encore créé de projet.
+                            Commencez par partager une idée,
+                            un texte ou un lien produit.
+                        </p>
+
+                        <a href="nouveau.html"
+                            class="btn btn-primary"
+                            id="empty-create-button">
+
+                            Créer mon premier projet →
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- PROJECT LIST -->
+
+                    <div class="projects-list"
+                        id="projects-list"
+                        aria-live="polite">
+
+                        <!--
+                            Les projets seront ajoutés ici
+                            automatiquement par dashboard.js.
+                        -->
+
+                    </div>
+
+                </section>
+
+
+                <!-- QUICK ACTIONS -->
+
+                <section class="quick-actions-section"
+                    id="quick-actions-section">
+
+                    <div class="projects-header">
+
+                        <div>
+
+                            <span class="dashboard-eyebrow">
+                                ALLER PLUS LOIN
+                            </span>
+
+                            <h2>Accès rapides</h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="quick-actions-grid">
+
+                        <a href="nouveau.html"
+                            class="quick-action-card"
+                            id="quick-new-video">
+
+                            <div class="quick-action-icon">
+                                ✦
+                            </div>
+
+                            <div>
+                                <h3>Nouvelle vidéo</h3>
+
+                                <p>
+                                    Transformez une idée en contenu.
+                                </p>
+                            </div>
+
+                            <span class="quick-action-arrow">→</span>
+
+                        </a>
+
+
+                        <a href="marque.html"
+                            class="quick-action-card"
+                            id="quick-brand">
+
+                            <div class="quick-action-icon">
+                                ◇
+                            </div>
+
+                            <div>
+                                <h3>Ma marque</h3>
+
+                                <p>
+                                    Gérez votre identité de marque.
+                                </p>
+                            </div>
+
+                            <span class="quick-action-arrow">→</span>
+
+                        </a>
+
+
+                        <a href="guide.html"
+                            class="quick-action-card"
+                            id="quick-guide">
+
+                            <div class="quick-action-icon">
+                                ?
+                            </div>
+
+                            <div>
+                                <h3>Centre d'aide</h3>
+
+                                <p>
+                                    Apprenez à utiliser B-Clip.
+                                </p>
+                            </div>
+
+                            <span class="quick-action-arrow">→</span>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOTER -->
+
+                <footer class="dashboard-footer"
+                    id="dashboard-footer">
+
+                    <p>
+                        © 2026 B-Clip. Tous droits réservés.
+                    </p>
+
+                    <div>
+
+                        <a href="confidentialite.html"
+                            id="dashboard-privacy-link">
+                            Confidentialité
+                        </a>
+
+                        <a href="conditions.html"
+                            id="dashboard-terms-link">
+                            Conditions
+                        </a>
+
+                    </div>
+
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SUPABASE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
