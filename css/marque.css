@@ -1,369 +1,351 @@
 
-/* =========================================
-   B-CLIP — BRAND MANAGEMENT PAGE
-   ========================================= */
+/* ========================================
+   BROOKS AIR / B-CLIP — MARQUE
+   css/pages/marque.css
+======================================== */
 
-.brand-page-heading {
-    margin-bottom: 35px;
+/* Layout principal */
+.brand-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
-.brand-page-heading h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(30px, 4vw, 42px);
-    letter-spacing: -1.5px;
-    margin-bottom: 12px;
+.brand-header {
+  margin-bottom: 32px;
 }
 
-.brand-page-heading p {
-    max-width: 600px;
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.8;
+.brand-header h1 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+  letter-spacing: -1.2px;
 }
 
-/* MAIN GRID */
-
-.brand-layout-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
-    align-items: start;
-    gap: 22px;
+.brand-header p {
+  max-width: 620px;
+  margin: 0;
+  color: #9292a5;
+  font-size: 15px;
+  line-height: 1.7;
 }
 
-/* EDITOR */
-
-.brand-editor-card {
-    min-width: 0;
-    padding: 30px;
-    border: 1px solid var(--border);
-    border-radius: 19px;
-    background: linear-gradient(145deg, #15151f, #101018);
+/* Grille */
+.brand-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.8fr);
+  gap: 24px;
+  align-items: start;
 }
 
-.brand-card-heading {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding-bottom: 25px;
-    margin-bottom: 27px;
-    border-bottom: 1px solid var(--border);
+/* Cartes */
+.brand-card {
+  padding: 30px;
+  background: #11111b;
+  border: 1px solid #252536;
+  border-radius: 20px;
 }
 
-.brand-heading-icon {
-    width: 45px;
-    height: 45px;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-    border-radius: 13px;
-    background: rgba(139,92,246,0.15);
-    color: #c4b5fd;
-    font-size: 23px;
+.brand-card h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 750;
 }
 
-.brand-card-heading h2 {
-    font-family: var(--font-heading);
-    font-size: 18px;
-    margin-bottom: 4px;
+.brand-card-description {
+  margin: 0 0 28px;
+  color: #85859a;
+  font-size: 13px;
+  line-height: 1.6;
 }
 
-.brand-card-heading p {
-    color: var(--muted);
-    font-size: 12px;
+/* Formulaire */
+.brand-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
 }
 
-/* FORM */
-
-.brand-form-group {
-    margin-bottom: 26px;
+.brand-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
 }
 
-.brand-form-group label {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 13px;
-    font-weight: 700;
+.brand-field label {
+  color: #e8e8f0;
+  font-size: 13px;
+  font-weight: 650;
 }
 
-.required-star {
-    color: #c084fc;
+.brand-field input,
+.brand-field textarea,
+.brand-field select {
+  width: 100%;
+  padding: 14px 16px;
+  color: #ffffff;
+  background: #0b0b13;
+  border: 1px solid #303044;
+  border-radius: 11px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.brand-form-group .form-control {
-    min-height: 51px;
-    padding: 14px 16px;
-    border-radius: 11px;
-    background: #0c0c14;
-    font-size: 13px;
+.brand-field input {
+  min-height: 49px;
 }
 
-.brand-form-group textarea.form-control {
-    min-height: 125px;
-    line-height: 1.7;
+.brand-field textarea {
+  min-height: 125px;
+  resize: vertical;
+  line-height: 1.6;
 }
 
-.brand-form-group .form-control:focus {
-    border-color: #8b5cf6;
-    box-shadow: 0 0 0 3px rgba(139,92,246,0.1);
+.brand-field input::placeholder,
+.brand-field textarea::placeholder {
+  color: #626276;
 }
 
-.brand-field-hint {
-    display: block;
-    margin-top: 9px;
-    color: #777789;
-    font-size: 11px;
-    line-height: 1.6;
+.brand-field input:focus,
+.brand-field textarea:focus,
+.brand-field select:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.13);
 }
 
-/* FORM ACTIONS */
-
-.brand-form-actions {
-    display: flex;
-    justify-content: flex-end;
-    padding-top: 22px;
-    border-top: 1px solid var(--border);
+.brand-field small {
+  color: #77778c;
+  font-size: 12px;
+  line-height: 1.5;
 }
 
-.brand-form-actions .btn {
-    min-height: 48px;
+/* Bouton */
+#brand-save-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 20px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8b5cf6, #6d3be8);
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
-.brand-form-actions .btn:disabled {
-    opacity: 0.45;
-    cursor: not-allowed;
+#brand-save-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.25);
 }
 
-/* FEEDBACK */
-
-.brand-feedback {
-    padding: 14px 16px;
-    margin-bottom: 20px;
-    border-radius: 11px;
-    font-size: 12px;
-    line-height: 1.6;
-    overflow-wrap: anywhere;
+#brand-save-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 
-.brand-feedback-error {
-    border: 1px solid rgba(248,113,113,0.2);
-    background: rgba(248,113,113,0.08);
-    color: #fca5a5;
+/* Messages */
+#brand-error,
+#brand-success {
+  margin: 0 0 18px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
-.brand-feedback-success {
-    border: 1px solid rgba(74,222,128,0.2);
-    background: rgba(74,222,128,0.08);
-    color: #86efac;
+#brand-error {
+  color: #ff9b9b;
+  background: rgba(239, 68, 68, 0.09);
+  border: 1px solid rgba(239, 68, 68, 0.25);
 }
 
-/* SIDE COLUMN */
-
-.brand-side-column {
-    display: grid;
-    gap: 17px;
+#brand-success {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.09);
+  border: 1px solid rgba(34, 197, 94, 0.22);
 }
 
-/* BRAND PREVIEW */
+/* Aperçu de marque */
+.brand-preview {
+  position: relative;
+  overflow: hidden;
+  padding: 26px;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(139, 92, 246, 0.2), transparent 38%),
+    #151521;
+  border: 1px solid #302744;
+  border-radius: 18px;
+}
 
-.brand-identity-card {
-    position: relative;
-    overflow: hidden;
-    padding: 26px;
-    border: 1px solid rgba(167,139,250,0.22);
-    border-radius: 19px;
-    background:
-        radial-gradient(circle at 85% 5%, rgba(168,85,247,0.23), transparent 45%),
-        linear-gradient(145deg, #21163a, #11111b);
+.brand-preview::before {
+  position: absolute;
+  top: -55px;
+  right: -55px;
+  width: 150px;
+  height: 150px;
+  content: "";
+  background: rgba(139, 92, 246, 0.08);
+  border-radius: 50%;
+  filter: blur(5px);
 }
 
 .brand-preview-label {
-    color: #c4b5fd;
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
+  position: relative;
+  margin: 0 0 25px;
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
 }
 
-.brand-preview-symbol {
-    width: 65px;
-    height: 65px;
-    display: grid;
-    place-items: center;
-    margin: 27px 0 20px;
-    border: 1px solid rgba(255,255,255,0.16);
-    border-radius: 19px;
-    background: rgba(255,255,255,0.07);
-    color: white;
-    font-size: 31px;
+.brand-preview h3 {
+  position: relative;
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -0.8px;
+  overflow-wrap: anywhere;
 }
 
-.brand-identity-card h3 {
-    overflow-wrap: anywhere;
-    font-family: var(--font-heading);
-    font-size: 23px;
-    margin-bottom: 6px;
-}
-
-.brand-identity-card > p {
-    color: #aaa1bd;
-    font-size: 12px;
+.brand-preview p {
+  position: relative;
+  margin: 0;
+  color: #a1a1b5;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
 }
 
 .brand-preview-divider {
-    height: 1px;
-    margin: 23px 0 17px;
-    background: rgba(255,255,255,0.12);
+  height: 1px;
+  margin: 24px 0;
+  background: #343044;
 }
 
-.brand-preview-status {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #d4c9e8;
-    font-size: 10px;
+.brand-preview-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 18px;
+  padding: 8px 11px;
+  color: #d8c7ff;
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
 }
 
-.brand-preview-status span {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #a78bfa;
+/* Conseils */
+.brand-tips {
+  margin-top: 20px;
+  padding: 22px;
+  background: #101019;
+  border: 1px solid #252536;
+  border-radius: 16px;
 }
 
-/* INFORMATION CARD */
-
-.brand-info-card {
-    padding: 24px;
-    border: 1px solid var(--border);
-    border-radius: 17px;
-    background: #13131d;
+.brand-tips h3 {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 750;
 }
 
-.brand-info-icon {
-    width: 38px;
-    height: 38px;
+.brand-tips ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brand-tips li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #9999ad;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.brand-tips li::before {
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  margin-top: 6px;
+  content: "";
+  background: #9b72ff;
+  border-radius: 50%;
+}
+
+/* États d'accessibilité */
+.brand-field input:focus-visible,
+.brand-field textarea:focus-visible,
+.brand-field select:focus-visible,
+#brand-save-button:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+/* Responsive tablette */
+@media (max-width: 900px) {
+  .brand-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-side {
     display: grid;
-    place-items: center;
-    margin-bottom: 16px;
-    border-radius: 11px;
-    background: rgba(139,92,246,0.13);
-    color: #c4b5fd;
-    font-size: 19px;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+
+  .brand-tips {
+    margin-top: 0;
+  }
 }
 
-.brand-info-card > h3 {
-    font-family: var(--font-heading);
-    font-size: 16px;
-    margin-bottom: 9px;
-}
+/* Responsive mobile */
+@media (max-width: 600px) {
+  .brand-header {
+    margin-bottom: 24px;
+  }
 
-.brand-info-card > p {
-    color: var(--muted);
-    font-size: 11px;
-    line-height: 1.7;
-    margin-bottom: 22px;
-}
+  .brand-card {
+    padding: 21px;
+    border-radius: 16px;
+  }
 
-.brand-benefit-item {
+  .brand-side {
     display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 16px 0;
-    border-top: 1px solid var(--border);
-}
+    flex-direction: column;
+  }
 
-.brand-benefit-item > span {
-    color: #a78bfa;
-    font-family: var(--font-heading);
-    font-size: 12px;
-    font-weight: 700;
-}
+  .brand-preview,
+  .brand-tips {
+    padding: 21px;
+  }
 
-.brand-benefit-item strong {
-    display: block;
-    margin-bottom: 5px;
-    font-size: 11px;
-}
+  .brand-form {
+    gap: 18px;
+  }
 
-.brand-benefit-item p {
-    color: var(--muted);
-    font-size: 10px;
-    line-height: 1.6;
-}
-
-/* TIP CARD */
-
-.brand-tip-card {
-    padding: 20px;
-    border: 1px solid rgba(139,92,246,0.17);
-    border-radius: 15px;
-    background: rgba(139,92,246,0.06);
-}
-
-.brand-tip-card > span {
-    display: block;
-    margin-bottom: 10px;
-    color: #c4b5fd;
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-}
-
-.brand-tip-card p {
-    color: #b7b4c4;
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 1000px) {
-
-    .brand-layout-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .brand-side-column {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .brand-tip-card {
-        grid-column: 1 / -1;
-    }
-
-}
-
-@media (max-width: 700px) {
-
-    .brand-page-heading h1 {
-        font-size: 31px;
-    }
-
-    .brand-page-heading p {
-        font-size: 12px;
-    }
-
-    .brand-editor-card {
-        padding: 21px 17px;
-    }
-
-    .brand-card-heading h2 {
-        font-size: 16px;
-    }
-
-    .brand-form-actions {
-        display: block;
-    }
-
-    .brand-form-actions .btn {
-        width: 100%;
-    }
-
-    .brand-side-column {
-        grid-template-columns: 1fr;
-    }
-
-    .brand-tip-card {
-        grid-column: auto;
-    }
-
+  .brand-field input,
+  .brand-field textarea,
+  .brand-field select {
+    font-size: 16px;
+  }
 }
