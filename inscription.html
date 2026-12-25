@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Créer un compte | B-Clip</title>
+
+    <meta name="description"
+        content="Créez votre compte B-Clip et transformez vos idées en vidéos courtes.">
+
+    <meta name="theme-color" content="#08080d">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="navbar" id="main-header">
+
+        <div class="container navbar-inner">
+
+            <a href="index.html" class="logo" id="brand-logo">
+                <span class="logo-icon">B</span>
+                B-Clip
+            </a>
+
+            <a href="connexion.html"
+                class="btn btn-secondary"
+                id="header-login-button">
+                Déjà un compte ?
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- REGISTRATION -->
+
+        <section class="form-container" id="registration-section">
+
+            <div style="text-align:center; margin-bottom:28px;">
+
+                <div class="feature-icon"
+                    style="margin:0 auto 18px;">
+                    ✦
+                </div>
+
+                <h1 id="registration-title">
+                    Créez votre compte.
+                </h1>
+
+                <p class="form-description"
+                    id="registration-description">
+                    Rejoignez B-Clip et donnez vie à vos idées vidéo.
+                </p>
+
+            </div>
+
+
+            <form id="registration-form">
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="signup-name">
+                        Nom complet
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="signup-name"
+                        name="name"
+                        placeholder="Votre nom complet"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="signup-email">
+                        Adresse e-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="signup-email"
+                        name="email"
+                        placeholder="vous@exemple.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="signup-password">
+                        Mot de passe
+                    </label>
+
+                    <input
+                        type="password"
+                        class="form-control"
+                        id="signup-password"
+                        name="password"
+                        placeholder="Minimum 8 caractères"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="signup-password-confirm">
+                        Confirmer le mot de passe
+                    </label>
+
+                    <input
+                        type="password"
+                        class="form-control"
+                        id="signup-password-confirm"
+                        name="password_confirmation"
+                        placeholder="Confirmez votre mot de passe"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TERMS -->
+
+                <div class="form-group">
+
+                    <label
+                        style="display:flex; align-items:flex-start; gap:10px; font-weight:400;">
+
+                        <input
+                            type="checkbox"
+                            id="signup-terms"
+                            name="terms"
+                            required
+                            style="margin-top:4px; accent-color:#8b5cf6;"
+                        >
+
+                        <span>
+                            J'accepte les
+                            <a href="conditions.html"
+                                style="color:#a78bfa;">
+                                conditions d'utilisation
+                            </a>
+                            et la
+                            <a href="confidentialite.html"
+                                style="color:#a78bfa;">
+                                politique de confidentialité
+                            </a>.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- ERROR MESSAGE -->
+
+                <div id="signup-error"
+                    role="alert"
+                    aria-live="polite"
+                    hidden>
+                </div>
+
+
+                <!-- SUCCESS MESSAGE -->
+
+                <div id="signup-success"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="btn btn-primary btn-block"
+                    id="signup-submit-button">
+
+                    Créer mon compte →
+
+                </button>
+
+            </form>
+
+
+            <div class="form-footer" id="registration-footer">
+
+                Vous avez déjà un compte ?
+
+                <a href="connexion.html"
+                    id="registration-login-link">
+                    Connectez-vous
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="main-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom">
+
+                <p>© 2026 B-Clip. Tous droits réservés.</p>
+
+                <a href="confidentialite.html"
+                    id="signup-privacy-link">
+                    Confidentialité
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
