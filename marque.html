@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ma marque | B-Clip</title>
+
+    <meta name="description"
+        content="Configurez l'identité de votre marque sur B-Clip pour créer des contenus vidéo cohérents.">
+
+    <meta name="theme-color" content="#08080d">
+<link rel="stylesheet" href="css/marque.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout" id="brand-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="dashboard-sidebar" id="dashboard-sidebar">
+
+            <a href="index.html" class="logo dashboard-logo" id="brand-logo">
+                <span class="logo-icon">B</span>
+                B-Clip
+            </a>
+
+
+            <div class="sidebar-section">
+
+                <span class="sidebar-label">ESPACE DE TRAVAIL</span>
+
+                <nav class="sidebar-nav">
+
+                    <a href="dashboard.html"
+                        class="sidebar-link"
+                        id="sidebar-dashboard">
+
+                        <span class="sidebar-icon">▦</span>
+                        Tableau de bord
+
+                    </a>
+
+                    <a href="nouveau.html"
+                        class="sidebar-link"
+                        id="sidebar-new-project">
+
+                        <span class="sidebar-icon">＋</span>
+                        Nouvelle création
+
+                    </a>
+
+                    <a href="dashboard.html#projects-section"
+                        class="sidebar-link"
+                        id="sidebar-projects">
+
+                        <span class="sidebar-icon">▤</span>
+                        Mes projets
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <div class="sidebar-section">
+
+                <span class="sidebar-label">MON ENTREPRISE</span>
+
+                <nav class="sidebar-nav">
+
+                    <a href="marque.html"
+                        class="sidebar-link active"
+                        id="sidebar-brand">
+
+                        <span class="sidebar-icon">◇</span>
+                        Ma marque
+
+                    </a>
+
+                    <a href="tarifs.html"
+                        class="sidebar-link"
+                        id="sidebar-subscription">
+
+                        <span class="sidebar-icon">✧</span>
+                        Abonnement
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help">
+
+                    <div class="help-icon">✦</div>
+
+                    <h4>Besoin d'aide ?</h4>
+
+                    <p>
+                        Apprenez à utiliser B-Clip pour développer
+                        votre contenu vidéo.
+                    </p>
+
+                    <a href="guide.html" id="sidebar-guide-link">
+                        Consulter le guide →
+                    </a>
+
+                </div>
+
+
+                <div class="sidebar-profile">
+
+                    <div class="profile-avatar">B</div>
+
+                    <div class="profile-info">
+
+                        <strong>Mon compte</strong>
+
+                        <span>Compte B-Clip</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <main class="dashboard-main" id="brand-main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="dashboard-topbar">
+
+                <div class="topbar-left">
+
+                    <span class="topbar-breadcrumb">
+                        Mon entreprise
+                    </span>
+
+                    <span class="breadcrumb-separator">/</span>
+
+                    <strong>Ma marque</strong>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <a href="dashboard.html"
+                        class="btn btn-secondary"
+                        id="brand-back-button">
+
+                        ← Tableau de bord
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+
+            <div class="dashboard-content">
+
+
+                <!-- PAGE HEADING -->
+
+                <section class="brand-page-heading"
+                    id="brand-page-heading">
+
+                    <div>
+
+                        <span class="dashboard-eyebrow">
+                            IDENTITÉ DE MARQUE
+                        </span>
+
+                        <h1>
+                            Votre marque.
+                            <span class="gradient-text">
+                                Votre identité.
+                            </span>
+                        </h1>
+
+                        <p>
+                            Définissez les informations essentielles
+                            de votre marque pour aider B-Clip à préparer
+                            des contenus adaptés à votre activité.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- BRAND LAYOUT -->
+
+                <div class="brand-layout-grid">
+
+
+                    <!-- FORM -->
+
+                    <section class="brand-editor-card"
+                        id="brand-editor-card">
+
+                        <div class="brand-card-heading">
+
+                            <div class="brand-heading-icon">
+                                ◇
+                            </div>
+
+                            <div>
+
+                                <h2>Informations de la marque</h2>
+
+                                <p>
+                                    Présentez votre marque à B-Clip.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <form id="brand-form">
+
+
+                            <!-- BRAND NAME -->
+
+                            <div class="brand-form-group">
+
+                                <label for="brand-name">
+                                    Nom de la marque
+                                    <span class="required-star">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="brand-name"
+                                    name="nom"
+                                    placeholder="Exemple : Studio Nova"
+                                    maxlength="120"
+                                    autocomplete="organization"
+                                    required
+                                >
+
+                                <span class="brand-field-hint">
+                                    Le nom utilisé pour identifier
+                                    votre marque.
+                                </span>
+
+                            </div>
+
+
+                            <!-- BRAND TONE -->
+
+                            <div class="brand-form-group">
+
+                                <label for="brand-tone">
+                                    Ton de communication
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="brand-tone"
+                                    name="ton"
+                                    placeholder="Exemple : Moderne, premium, audacieux, chaleureux, professionnel..."
+                                    maxlength="1500"
+                                    rows="5"
+                                ></textarea>
+
+                                <span class="brand-field-hint">
+                                    Décrivez la personnalité de votre
+                                    marque et la manière dont elle
+                                    s'adresse à son audience.
+                                </span>
+
+                            </div>
+
+
+                            <!-- TARGET AUDIENCE -->
+
+                            <div class="brand-form-group">
+
+                                <label for="brand-audience">
+                                    Public cible
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="brand-audience"
+                                    name="public_cible"
+                                    placeholder="Exemple : Jeunes adultes de 18 à 30 ans intéressés par la mode, le streetwear et les tendances..."
+                                    maxlength="1500"
+                                    rows="5"
+                                ></textarea>
+
+                                <span class="brand-field-hint">
+                                    Décrivez les personnes que vous
+                                    souhaitez atteindre avec vos vidéos.
+                                </span>
+
+                            </div>
+
+
+                            <!-- ERROR MESSAGE -->
+
+                            <div class="brand-feedback brand-feedback-error"
+                                id="brand-error"
+                                role="alert"
+                                aria-live="polite"
+                                hidden>
+
+                            </div>
+
+
+                            <!-- SUCCESS MESSAGE -->
+
+                            <div class="brand-feedback brand-feedback-success"
+                                id="brand-success"
+                                role="status"
+                                aria-live="polite"
+                                hidden>
+
+                            </div>
+
+
+                            <!-- SUBMIT -->
+
+                            <div class="brand-form-actions">
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary"
+                                    id="brand-save-button"
+                                    disabled>
+
+                                    Enregistrer ma marque →
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- INFORMATION PANEL -->
+
+                    <aside class="brand-side-column">
+
+
+                        <!-- IDENTITY CARD -->
+
+                        <div class="brand-identity-card"
+                            id="brand-identity-card">
+
+                            <span class="brand-preview-label">
+                                VOTRE IDENTITÉ
+                            </span>
+
+                            <div class="brand-preview-symbol">
+                                ◇
+                            </div>
+
+                            <h3 id="brand-preview-name">
+                                Votre marque
+                            </h3>
+
+                            <p>
+                                Votre identité commence ici.
+                            </p>
+
+                            <div class="brand-preview-divider"></div>
+
+                            <span class="brand-preview-status">
+                                <span></span>
+                                Espace de marque
+                            </span>
+
+                        </div>
+
+
+                        <!-- WHY THIS MATTERS -->
+
+                        <div class="brand-info-card"
+                            id="brand-benefits-card">
+
+                            <div class="brand-info-icon">
+                                ✦
+                            </div>
+
+                            <h3>
+                                Pourquoi configurer votre marque ?
+                            </h3>
+
+                            <p>
+                                Votre identité aide à orienter
+                                la création de vos contenus.
+                            </p>
+
+
+                            <div class="brand-benefit-item">
+
+                                <span>01</span>
+
+                                <div>
+
+                                    <strong>Une communication cohérente</strong>
+
+                                    <p>
+                                        Gardez un ton adapté
+                                        à votre image.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="brand-benefit-item">
+
+                                <span>02</span>
+
+                                <div>
+
+                                    <strong>Un public mieux ciblé</strong>
+
+                                    <p>
+                                        Préparez des messages
+                                        adaptés à vos clients.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="brand-benefit-item">
+
+                                <span>03</span>
+
+                                <div>
+
+                                    <strong>Des contenus personnalisés</strong>
+
+                                    <p>
+                                        Donnez à B-Clip le contexte
+                                        nécessaire pour vos créations.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- TIP -->
+
+                        <div class="brand-tip-card"
+                            id="brand-tip-card">
+
+                            <span>CONSEIL B-CLIP</span>
+
+                            <p>
+                                Soyez précis dans la description
+                                de votre ton et de votre public.
+                                Plus le contexte est clair,
+                                mieux vos futurs contenus pourront
+                                refléter votre marque.
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <footer class="dashboard-footer"
+                    id="brand-footer">
+
+                    <p>
+                        © 2026 B-Clip. Tous droits réservés.
+                    </p>
+
+                    <div>
+
+                        <a href="confidentialite.html"
+                            id="brand-privacy-link">
+                            Confidentialité
+                        </a>
+
+                        <a href="conditions.html"
+                            id="brand-terms-link">
+                            Conditions
+                        </a>
+
+                    </div>
+
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SUPABASE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/marque.js"></script>
+
+</body>
+
+</html>
